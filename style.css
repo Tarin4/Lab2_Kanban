@@ -1,0 +1,41 @@
+/* General page setup */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+/* Kanban column layout */
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.column {
+    background: #dfe3e6;
+    border-radius: 5px;
+    padding: 10px;
+    min-height: 500px;
+}
+
+/* Task card design */
+.task-card {
+    background: white;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 3px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    list-style: none;
+}
+
+/* Hide modal when not in use */
+.is-hidden {
+    display: none;
+}
